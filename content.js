@@ -35,7 +35,7 @@ window.CARAVAN = {
   ],
 
   /* ---------- NUMBERS ---------- */
-  yearsServing: 9,        // the 1 → 8+ counter at the top, and the About numbers
+  yearsServing: 8,        // the 1 → 8+ counter at the top, and the About numbers
   googleRating: 4.1,      // rating circle + stars
   dishesCount:  70,       // “70+ dishes & drinks”
 
